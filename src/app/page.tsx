@@ -47,7 +47,8 @@ export default async function LandingPage() {
       <section className={styles.heroPanel} aria-label={t("landingWelcomeAria")}>
         <div className={styles.heroTop}>
           <Link href="/" className={styles.wordmark} aria-label={t("landingHomeAria")}>
-            {locale === "en" ? "WiseShare AI" : "慧享 AI"}
+            <img src="/logo-mark.png" alt="" className={styles.wordmarkMark} />
+            <span>{locale === "en" ? "WiseShare AI" : "慧享 AI"}</span>
           </Link>
           <nav className={styles.authNav} aria-label={t("landingAccountAria")}>
             <LanguageSwitcher tone="bare" />
@@ -201,6 +202,42 @@ export default async function LandingPage() {
         </ScrollReveal>
       </section>
 
+      <section
+        id="our-logo"
+        className={styles.logoSection}
+        aria-labelledby="our-logo-title"
+      >
+        <ScrollReveal className={styles.logoInner} delay={0.05} distance={28}>
+          <img
+            src="/our-logo.jpg"
+            alt={t("landingLogoTitle")}
+            className={styles.logoMark}
+          />
+          <h2 id="our-logo-title" className={styles.logoTitle}>
+            {t("landingLogoTitle")}
+          </h2>
+          <p className={styles.logoIntro}>{t("landingLogoIntro")}</p>
+          <h3 className={styles.logoConcept}>{t("landingLogoConcept")}</h3>
+          <div className={styles.logoLayers}>
+            <article className={styles.logoLayer}>
+              <span className={styles.infoNumber}>1</span>
+              <h3>{t("landingLogoRootTitle")}</h3>
+              <p>{t("landingLogoRootBody")}</p>
+            </article>
+            <article className={styles.logoLayer}>
+              <span className={styles.infoNumber}>2</span>
+              <h3>{t("landingLogoTrunkTitle")}</h3>
+              <p>{t("landingLogoTrunkBody")}</p>
+            </article>
+            <article className={styles.logoLayer}>
+              <span className={styles.infoNumber}>3</span>
+              <h3>{t("landingLogoLeavesTitle")}</h3>
+              <p>{t("landingLogoLeavesBody")}</p>
+            </article>
+          </div>
+        </ScrollReveal>
+      </section>
+
       <footer className={styles.footer}>
         <Link href="/" className={styles.brand} aria-label={t("landingHomeAria")}>
           <span className={styles.brandName}>
@@ -219,6 +256,7 @@ export default async function LandingPage() {
             className={styles.footerLinks}
             aria-label={locale === "en" ? "Legal" : locale === "zh-Hans" ? "法律信息" : "法律資訊"}
           >
+            <Link href="#our-logo">{t("landingLogoTitle")}</Link>
             <Link href="/privacy">{t("legalPrivacy")}</Link>
             <Link href="/terms">{t("legalTerms")}</Link>
           </nav>

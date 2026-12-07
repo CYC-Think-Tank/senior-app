@@ -154,6 +154,19 @@ const en = {
   landingCtaBody:
     "Start a conversation with WiseShare AI and turn a treasured memory into a video your family can keep.",
   landingFooterNote: "Stories become videos. Wisdom lives on.",
+  landingLogoTitle: "Our Logo",
+  landingLogoIntro:
+    "This is a jade tree, symbolizing the preciousness of life, wisdom, family legacy, and inspiration passed on to future generations to create a better future.",
+  landingLogoConcept: "Three-Layer Design Concept: From Roots to Legacy",
+  landingLogoRootTitle: "wiseshare.co Designed as the Roots | Wisdom & Legacy",
+  landingLogoRootBody:
+    "The roots symbolize seniors’ precious life experiences and wisdom.",
+  landingLogoTrunkTitle: "The Trunk | AI-Powered Storytelling",
+  landingLogoTrunkBody:
+    "AI forms the tree trunk, providing a platform to record life stories. The “i” represents “I,” with every individual’s story contributing to a family tree and lasting legacy.",
+  landingLogoLeavesTitle: "The Leaves | Inspiring Future Generations",
+  landingLogoLeavesBody:
+    "The leaves represent youth, inspired by seniors’ wisdom to cherish life and build a better society.",
   landingWelcomeAria: "Welcome",
   landingHomeAria: "WiseShare home",
   landingAccountAria: "Account",
@@ -472,6 +485,18 @@ const zhHans: typeof en = {
   landingCtaBody:
     "与慧享 AI 开始对话，把珍贵回忆编成家人可以珍藏的视频。",
   landingFooterNote: "故事编成动画，智慧代代相传。",
+  landingLogoTitle: "标志设计",
+  landingLogoIntro:
+    "这是一棵珍贵的翡翠树，象征生命的无价、智慧、家族传承与世代延续。",
+  landingLogoConcept: "三层设计理念：从根源到传承",
+  landingLogoRootTitle: "wiseshare.co 设计成树根｜智慧与传承",
+  landingLogoRootBody: "树根象征长者丰富的人生阅历、智慧与珍贵故事。",
+  landingLogoTrunkTitle: "树身｜AI 故事传承",
+  landingLogoTrunkBody:
+    "AI 设计成树身，作为记录人生故事的平台。「i」代表「我」，让每一个故事建立家族树（Family Legacy）。",
+  landingLogoLeavesTitle: "树叶｜启发未来世代",
+  landingLogoLeavesBody:
+    "树叶代表未来。长者的智慧启发年轻一代珍惜生命、传承价值，共同创造更美好的未来与社会。",
   landingWelcomeAria: "欢迎",
   landingHomeAria: "慧享首页",
   landingAccountAria: "账户",
@@ -727,6 +752,18 @@ const zhHant: typeof en = {
   landingCtaBody:
     "與慧享 AI 開始對話，把珍貴回憶編成家人可以珍藏的影片。",
   landingFooterNote: "故事編成動畫，智慧代代相傳。",
+  landingLogoTitle: "標誌設計",
+  landingLogoIntro:
+    "這是一棵珍貴的翡翠樹，象徵生命的無價、智慧、家族傳承與世代延續。",
+  landingLogoConcept: "三層設計理念：從根源到傳承",
+  landingLogoRootTitle: "wiseshare.co 設計成樹根｜智慧與傳承",
+  landingLogoRootBody: "樹根象徵長者豐富的人生閱歷、智慧與珍貴故事。",
+  landingLogoTrunkTitle: "樹身｜AI 故事傳承",
+  landingLogoTrunkBody:
+    "AI 設計成樹身，作為記錄人生故事的平台。「i」代表「我」，讓每一個故事建立家族樹（Family Legacy）。",
+  landingLogoLeavesTitle: "樹葉｜啟發未來世代",
+  landingLogoLeavesBody:
+    "樹葉代表未來。長者的智慧啟發年輕一代珍惜生命、傳承價值，共同創造更美好的未來與社會。",
   landingWelcomeAria: "歡迎",
   landingHomeAria: "慧享首頁",
   landingAccountAria: "帳戶",
